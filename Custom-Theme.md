@@ -7,4 +7,20 @@ In the (near) future customers should be able to customize the look of the priva
 + about screen (?)
 + language (?)
 
-The idea is to automate this progress. Ideally the customer would provide all necessary information and a build server builds the app. This could be done with a simple script.
+The idea is to automate this progress. Ideally the customer would provide all necessary information and a build server builds the app. This could be done with a simple script. Inside the source code exist a file `lib/utils/customizations.dart` containing several of the values that must be changed in this progress.
+
+### What must be changed:
+
+#### Application Name
+
+Flutter:
++ customization - `applicationName` changes the name displayed in the main screen and the alias in the application overview.
++ `pubspec.yaml` - The key `name:` does not seem to make any difference.
+
+Android:
++ `android/app/src/main/AndroidManifest.xml` the key `<manifest .. <application .. android:label` must be changed.
+
+iOS:
++ (?)
+
+
