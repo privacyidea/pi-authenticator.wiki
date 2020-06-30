@@ -11,16 +11,26 @@ The idea is to automate this progress. Ideally the customer would provide all ne
 
 ### What must be changed:
 
+#### Icons
+
+TODO
+
 #### Application Name
 
 Flutter:
-+ customization - `applicationName` changes the name displayed in the main screen and the alias in the application overview.
++ `lib/utils/customizations.dart` - `applicationName` changes the name displayed in the main screen and the alias in the application overview.
 + `pubspec.yaml` - The key `name:` does not seem to make any difference.
 
 Android:
 + `android/app/src/main/AndroidManifest.xml` the key `<manifest .. <application .. android:label` must be changed.
 
 iOS:
-+ (?)
++ TODO
+
+
+#### Color scheme
+
+Flutter:
++ `lib/utils/customizations.dart` contains two keys to change the color scheme of the application: `PRIMARY_COLOR` and `DARK_ACCENT_COLOR` these accept hex values for RGBH.
 
 
