@@ -46,6 +46,7 @@ Flutter:
 
 Flutter:
 + see Icons -> Flutter
++ The information displayed there is currently set in `lib/screens/main_screen.dart`
 + To be discussed
 
 #### Language
