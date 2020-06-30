@@ -9,7 +9,9 @@ In the (near) future customers should be able to customize the look of the priva
 
 The idea is to automate this progress. Ideally the customer would provide all necessary information and a build server builds the app. This could be done with a simple script. Inside the source code exist a file `lib/utils/customizations.dart` containing several of the values that must be changed in this progress.
 
-### What must be changed:
+The customization of the iOS app needs further discussion as iOS development is closely liked to XCode.
+
+### Things that must be changed:
 
 #### Icons
 
