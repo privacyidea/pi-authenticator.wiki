@@ -40,4 +40,15 @@ iOS:
 Flutter:
 + `lib/utils/customizations.dart` contains two keys to change the color scheme of the application: `PRIMARY_COLOR` and `DARK_ACCENT_COLOR` these accept hex values for RGBH.
 
+#### About screen
+
+Flutter:
++ see Icons -> Flutter
++ To be discussed
+
+#### Language
+
+Flutter:
++ To be discussed
+
 
