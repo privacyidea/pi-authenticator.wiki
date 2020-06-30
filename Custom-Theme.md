@@ -13,7 +13,14 @@ The idea is to automate this progress. Ideally the customer would provide all ne
 
 #### Icons
 
-TODO
+Android:
++ `android/app/src/main/res` contains all images used by android (launcher icon, launch background)
+
+iOS:
++ TODO
+
+Flutter:
++ `res/logo` contains the logos used in the 'main' screen and in the 'about' screen of the app.
 
 #### Application Name
 
